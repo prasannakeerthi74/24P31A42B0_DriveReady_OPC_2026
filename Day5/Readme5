@@ -1,0 +1,38 @@
+# Day 5 – Retrieval-Augmented Generation (RAG)
+
+## Project Overview
+This project focuses on building a Retrieval-Augmented Generation (RAG) based chatbot. It retrieves relevant information from a knowledge base and generates accurate, context-based answers using a Large Language Model (LLM).
+
+## Technologies Used
+- Python
+- LangChain
+- Groq LLM
+- Hugging Face Embeddings
+- ChromaDB
+- Sentence Transformers
+
+## Features
+- Creates a knowledge base using documents.
+- Converts text documents into embeddings.
+- Stores and retrieves information using ChromaDB.
+- Finds relevant information based on user queries.
+- Generates context-based answers using Groq LLM.
+- Answers frequently asked questions.
+
+## Working Process
+1. Load documents into the knowledge base.
+2. Split documents into smaller chunks.
+3. Convert text chunks into embeddings.
+4. Store embeddings in ChromaDB.
+5. Retrieve relevant information based on the user's question.
+6. Pass the retrieved context to the Groq LLM.
+7. Generate and display the final answer.
+
+## Current Status
+The basic RAG chatbot implementation is completed. ChromaDB integration was initially pending due to a dependency compatibility issue. The updated implementation includes ChromaDB integration.
+
+## Outcome
+Successfully learned the basic implementation of a RAG-based chatbot, including document processing, embeddings, information retrieval, and context-based answer generation using an LLM.
+
+## Conclusion
+This task helped me understand how Retrieval-Augmented Generation (RAG) works and how it can be used to build intelligent chatbots that answer questions using a custom knowledge base.
