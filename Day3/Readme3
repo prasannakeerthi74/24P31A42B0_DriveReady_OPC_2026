@@ -1,0 +1,151 @@
+# 🍽️ Smart Restaurant AI Chatbot
+
+## 📌 Project Overview
+
+Smart Restaurant AI Chatbot is an AI-powered conversational assistant developed using Python, LangChain, and Groq LLM.
+
+It helps customers get information about restaurant menu items, food prices, and other restaurant-related queries.
+
+The chatbot maintains conversation history, allowing it to remember previous customer messages and provide contextual responses.
+
+## 🎯 Objectives
+
+- Develop an intelligent restaurant chatbot.
+- Answer customer questions about the restaurant menu.
+- Provide accurate food prices.
+- Maintain conversation history.
+- Generate friendly and context-aware responses.
+- Avoid generating incorrect menu information.
+
+## 🛠️ Technologies Used
+
+- Python
+- LangChain
+- LangChain Groq
+- Groq LLM
+- CSV
+- Google Colab
+
+## 🤖 AI Model
+
+- Model: `openai/gpt-oss-120b`
+- Temperature: `0.3`
+- LLM Provider: Groq
+
+## 🍕 Restaurant Menu
+
+| Food Item | Price |
+|---|---:|
+| Biryani | ₹180 |
+| Pizza | ₹250 |
+| Burger | ₹120 |
+| Fried Rice | ₹150 |
+| Ice Cream | ₹80 |
+
+## ⚙️ Working Process
+
+1. Install the required Python libraries.
+2. Import LangChain and Groq modules.
+3. Configure the Groq API key.
+4. Initialize the Groq language model.
+5. Define the restaurant menu and system prompt.
+6. Create a conversational prompt template.
+7. Add conversation history using MessagesPlaceholder.
+8. Create a chatbot chain using LangChain.
+9. Accept customer questions.
+10. Generate AI responses using Groq.
+11. Update conversation history after every interaction.
+12. Allow customers to exit the chatbot.
+
+## ✨ Key Features
+
+- **Conversational AI:** Answers restaurant-related questions.
+- **Chat History:** Remembers previous conversations.
+- **Menu-Based Responses:** Provides predefined food items and prices.
+- **Context Awareness:** Uses previous messages to understand customer queries.
+- **Hallucination Control:** Avoids inventing unavailable menu items and prices.
+- **CSV Testing:** Supports optional chatbot response testing.
+- **Error Handling:** Handles missing API keys and execution errors.
+- **Exit Option:** Allows customers to end the conversation.
+
+## 💻 Installation
+
+Install the required packages:
+
+```bash
+pip install -q langchain langchain-groq
+```
+
+## 🔑 API Configuration
+
+Create a Groq API key and add it to Google Colab Secrets.
+
+Secret name:
+
+```text
+GROQ_API_KEY
+```
+
+Enable notebook access for the secret.
+
+## ▶️ How to Run
+
+1. Open the Python file in Google Colab.
+2. Install the required libraries.
+3. Add your Groq API key.
+4. Execute the Python program.
+5. Enter restaurant-related questions.
+6. Receive AI-generated responses.
+7. Type `exit`, `quit`, or `bye` to stop.
+
+## 🧪 Sample Interaction
+
+**User:** Hi, my name is Ravi.
+
+**Bot:** Hello Ravi! Welcome to Smart Restaurant. How can I help you?
+
+**User:** What is the price of Biryani?
+
+**Bot:** Biryani costs ₹180.
+
+**User:** What is my name?
+
+**Bot:** Your name is Ravi!
+
+## 🧪 CSV Testing
+
+The project supports optional CSV-based testing.
+
+CSV file name:
+
+```text
+test.csv
+```
+
+Required columns:
+
+```csv
+question,must_include
+"What is the price of Biryani?","180"
+"What is the price of Pizza?","250"
+```
+
+The test runner checks whether the expected keyword appears in the chatbot response.
+
+## 🔮 Future Enhancements
+
+- Online food ordering.
+- Voice-based chatbot.
+- Multilingual restaurant assistant.
+- Customer order tracking.
+- Google Sheets integration.
+- Web-based chatbot interface.
+- Real-time restaurant menu updates.
+
+## 📌 Project Type
+
+Agentic AI Learning / Conversational AI / LLM Application
+
+## 📝 Conclusion
+
+This project demonstrates how LangChain and Groq LLM can be integrated to develop a conversational restaurant assistant with chat history, contextual responses, predefined restaurant knowledge, and optional CSV testing.
