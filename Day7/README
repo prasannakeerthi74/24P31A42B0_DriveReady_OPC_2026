@@ -1,0 +1,98 @@
+# 🍽️ Restaurant Multi-Agent Order Management System
+
+## 📌 Project Overview
+This project implements a **Multi-Agent Workflow System** using LangGraph and Python to manage restaurant orders.
+
+The system consists of three main roles: Sales & Support, Owner Approval, and Operations. Each agent performs a specific task to ensure that customer orders are processed through an approval-based workflow.
+
+## 🎯 Objectives
+- Understand and process customer orders.
+- Create order drafts from customer messages.
+- Allow the owner to approve or reject orders.
+- Record approved orders.
+- Prevent unapproved orders from being saved.
+
+## 🤖 Agent Roles
+
+### 1. Sales & Support Agent
+- Interacts with customers.
+- Understands customer orders.
+- Prepares order drafts.
+
+### 2. Owner Approval Agent
+- Reviews the prepared order.
+- Approves or rejects the order.
+- Controls the next workflow step.
+
+### 3. Operations Agent
+- Processes approved orders.
+- Records approved orders.
+- Sends confirmation messages.
+
+## ⚙️ Technologies Used
+- Python
+- LangChain
+- LangGraph
+- Groq
+- Pydantic
+- ChromaDB
+- Python-dotenv
+
+## 🔄 Workflow
+1. Customer provides an order message.
+2. Sales & Support Agent prepares the order draft.
+3. Owner reviews the order.
+4. If approved, the Operations Agent processes the order.
+5. If rejected, the workflow stops without saving the order.
+
+## 📂 Project Structure
+
+```text
+restaurant-multi-agent-system/
+│
+├── graph.py
+├── tools.py
+├── roles.txt
+├── requirements.txt
+└── README.md
+```
+
+## 🚀 Installation and Execution
+
+### Step 1: Clone the Repository
+
+```bash
+git clone <your-repository-url>
+```
+
+### Step 2: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 3: Run the Project
+
+```bash
+python graph.py
+```
+
+## 💡 Key Features
+- Multi-agent architecture.
+- Role-based task execution.
+- Owner-controlled approval workflow.
+- Conditional routing using LangGraph.
+- Separate approval and rejection paths.
+
+## 📌 Expected Outcome
+The system demonstrates how multiple AI agents can work together to manage restaurant orders while maintaining human control over important business decisions.
+
+## 🔮 Future Enhancements
+- Integrate a Groq LLM for intelligent order understanding.
+- Add customer order validation.
+- Store approved orders in a database.
+- Implement automated confirmation messages.
+- Develop a Streamlit-based user interface.
+
+## 👩‍💻 Project Type
+Multi-Agent AI Workflow Project
